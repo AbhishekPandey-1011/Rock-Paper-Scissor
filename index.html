@@ -5,14 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Rock Paper Scissor</title>
     <link rel="stylesheet" href="style.css" />
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
   </head>
   <body>
+    <div class="mode-container">
+      <label for="match-mode"><strong>Game Mode:</strong></label>
+      <select id="match-mode">
+        <option value="1">Single Match</option>
+        <option value="3" selected>Best of 3</option>
+        <option value="5">Best of 5</option>
+      </select>
+    </div>
     <h1 id="opponent-score">0</h1>
     <img id="opponent-choice" />
     <br />
     <img id="your-choice" />
     <div id="choices"></div>
     <h1 id="your-score">0</h1>
+    <h2 id="game-status">Choose your move to start!</h2>
+    <button id="reset-btn">Reset Match</button>
   </body>
 </html>

@@ -3,29 +3,28 @@ body {
   text-align: center;
 }
 
-#opponent-choice {
-  width: 240px;
-  height: 240px;
-  /* background-color: cyan; */
-  margin-top: 10px;
-}
-
+/* Hide images until a move is picked */
+#opponent-choice,
 #your-choice {
   width: 240px;
   height: 240px;
-  /* background-color: yellow; */
   margin-top: 10px;
+  display: none;
 }
 
+/* Flexbox keeps choice buttons aligned on one line */
 #choices {
   width: 240px;
   height: 80px;
-  /* background-color: green; */
   margin: 0 auto;
   margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 5px;
 }
 
 #choices img {
   width: 80px;
   height: 80px;
+  cursor: pointer;
 }
